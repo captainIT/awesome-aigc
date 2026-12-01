@@ -6,7 +6,7 @@
 
 不是论文全集，也不是闭源产品黄页。只收：有代码或权重、能落地、社区仍在用，或对本工作区（动态漫画 / 讲解视频 / 配音）直接有用的项目。
 
-最近核对：2026-11-28。各分类按 GitHub star 降序；徽章为实时数据，排序以本次核对数为准。
+最近核对：2026-12-02。各分类按 GitHub star 降序；徽章为实时数据，排序以本次核对数为准。
 
 NVIDIA 列：`需要` = 官方本地路径依赖 NVIDIA CUDA；`可选` = CPU / Apple Silicon / AMD 也能跑；`不需要` = 在线 API、CPU 或程序化渲染即可。
 
@@ -103,9 +103,9 @@ NVIDIA 列：`需要` = 官方本地路径依赖 NVIDIA CUDA；`可选` = CPU / 
 | 项目 | ★ | NVIDIA | 最低显存 | 一句话 | 许可 |
 |---|---|---|---|---|---|
 | [facebookresearch/audiocraft](https://github.com/facebookresearch/audiocraft) | [![Stars](https://img.shields.io/github/stars/facebookresearch/audiocraft)](https://github.com/facebookresearch/audiocraft) | 可选 | 8G | MusicGen / AudioGen，文生音乐与音效 | MIT |
-| [ace-step/ACE-Step-1.5](https://github.com/ace-step/ACE-Step-1.5) | [![Stars](https://img.shields.io/github/stars/ace-step/ACE-Step-1.5)](https://github.com/ace-step/ACE-Step-1.5) | 可选 | 8G | ACE-Step 1.5，本地音乐生成当前主力 | MIT |
+| [ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5) | [![Stars](https://img.shields.io/github/stars/ACE-Music/ACE-Step-1.5)](https://github.com/ACE-Music/ACE-Step-1.5) | 可选 | 8G | ACE-Step 1.5，本地音乐生成当前主力 | MIT |
 | [multimodal-art-projection/YuE](https://github.com/multimodal-art-projection/YuE) | [![Stars](https://img.shields.io/github/stars/multimodal-art-projection/YuE)](https://github.com/multimodal-art-projection/YuE) | 可选 | 24G | YuE，开源歌声与带词音乐生成 | Apache-2.0 |
-| [ace-step/ACE-Step](https://github.com/ace-step/ACE-Step) | [![Stars](https://img.shields.io/github/stars/ace-step/ACE-Step)](https://github.com/ace-step/ACE-Step) | 可选 | 8G | 开源音乐基础模型，生成速度快 | Apache-2.0 |
+| [ACE-Music/ACE-Step](https://github.com/ACE-Music/ACE-Step) | [![Stars](https://img.shields.io/github/stars/ACE-Music/ACE-Step)](https://github.com/ACE-Music/ACE-Step) | 可选 | 8G | 开源音乐基础模型，生成速度快 | Apache-2.0 |
 | [Stability-AI/stable-audio-tools](https://github.com/Stability-AI/stable-audio-tools) | [![Stars](https://img.shields.io/github/stars/Stability-AI/stable-audio-tools)](https://github.com/Stability-AI/stable-audio-tools) | 可选 | 12G | Stable Audio 训练与推理工具 | MIT |
 
 ## 语音识别

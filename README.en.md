@@ -6,7 +6,7 @@ Curated open-source Git repos for **video generation, audio generation, comic ge
 
 This is not a paper index and not a closed-source product directory. We only list projects that have code or weights, that you can actually run, that the community still uses, or that plug directly into this workspace (motion comics / explainer videos / voiceover).
 
-Last checked: 2026-11-28. Tables in each section are sorted by GitHub stars (high → low). Badges stay live; ranking follows this snapshot.
+Last checked: 2026-12-02. Tables in each section are sorted by GitHub stars (high → low). Badges stay live; ranking follows this snapshot.
 
 NVIDIA column: `required` = official local path needs NVIDIA CUDA; `optional` = CPU / Apple Silicon / AMD also work; `no` = cloud API, CPU, or CPU rendering.
 
@@ -103,9 +103,9 @@ Use these when a still comic frame needs to talk or turn its head. Do not treat 
 | Project | ★ | NVIDIA | VRAM | One-liner | License |
 |---|---|---|---|---|---|
 | [facebookresearch/audiocraft](https://github.com/facebookresearch/audiocraft) | [![Stars](https://img.shields.io/github/stars/facebookresearch/audiocraft)](https://github.com/facebookresearch/audiocraft) | optional | 8G | MusicGen / AudioGen, text-to-music and SFX | MIT |
-| [ace-step/ACE-Step-1.5](https://github.com/ace-step/ACE-Step-1.5) | [![Stars](https://img.shields.io/github/stars/ace-step/ACE-Step-1.5)](https://github.com/ace-step/ACE-Step-1.5) | optional | 8G | ACE-Step 1.5, current local music-generation workhorse | MIT |
+| [ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5) | [![Stars](https://img.shields.io/github/stars/ACE-Music/ACE-Step-1.5)](https://github.com/ACE-Music/ACE-Step-1.5) | optional | 8G | ACE-Step 1.5, current local music-generation workhorse | MIT |
 | [multimodal-art-projection/YuE](https://github.com/multimodal-art-projection/YuE) | [![Stars](https://img.shields.io/github/stars/multimodal-art-projection/YuE)](https://github.com/multimodal-art-projection/YuE) | optional | 24G | YuE, open singing / lyric-conditioned music generation | Apache-2.0 |
-| [ace-step/ACE-Step](https://github.com/ace-step/ACE-Step) | [![Stars](https://img.shields.io/github/stars/ace-step/ACE-Step)](https://github.com/ace-step/ACE-Step) | optional | 8G | Open music foundation model, fast generation | Apache-2.0 |
+| [ACE-Music/ACE-Step](https://github.com/ACE-Music/ACE-Step) | [![Stars](https://img.shields.io/github/stars/ACE-Music/ACE-Step)](https://github.com/ACE-Music/ACE-Step) | optional | 8G | Open music foundation model, fast generation | Apache-2.0 |
 | [Stability-AI/stable-audio-tools](https://github.com/Stability-AI/stable-audio-tools) | [![Stars](https://img.shields.io/github/stars/Stability-AI/stable-audio-tools)](https://github.com/Stability-AI/stable-audio-tools) | optional | 12G | Stable Audio train + inference tools | MIT |
 
 ## Speech recognition
