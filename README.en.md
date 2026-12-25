@@ -6,7 +6,7 @@ Curated open-source Git repos for **video generation, audio generation, comic ge
 
 This is not a paper index and not a closed-source product directory. We only list projects that have code or weights, that you can actually run, that the community still uses, or that plug directly into this workspace (motion comics / explainer videos / voiceover).
 
-Last checked: 2026-12-22. Tables in each section are sorted by GitHub stars (high → low). Badges stay live; ranking follows this snapshot.
+Last checked: 2026-12-25. Tables in each section are sorted by GitHub stars (high → low). Badges stay live; ranking follows this snapshot.
 
 NVIDIA column: `required` = official local path needs NVIDIA CUDA; `optional` = CPU / Apple Silicon / AMD also work; `no` = cloud API, CPU, or CPU rendering.
 
@@ -93,8 +93,8 @@ Use these when a still comic frame needs to talk or turn its head. Do not treat 
 | [SWivid/F5-TTS](https://github.com/SWivid/F5-TTS) | [![Stars](https://img.shields.io/github/stars/SWivid/F5-TTS)](https://github.com/SWivid/F5-TTS) | optional | 8G | Flow Matching TTS; official NVIDIA / AMD / Intel / Apple | MIT |
 | [QwenLM/Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) | [![Stars](https://img.shields.io/github/stars/QwenLM/Qwen3-TTS)](https://github.com/QwenLM/Qwen3-TTS) | optional | 8G | Qwen3-TTS, streaming speech, voice design and cloning | Apache-2.0 |
 | [rany2/edge-tts](https://github.com/rany2/edge-tts) | [![Stars](https://img.shields.io/github/stars/rany2/edge-tts)](https://github.com/rany2/edge-tts) | no | — | Microsoft Edge online neural voices; default for motion comics here | see repo |
-| [SparkAudio/Spark-TTS](https://github.com/SparkAudio/Spark-TTS) | [![Stars](https://img.shields.io/github/stars/SparkAudio/Spark-TTS)](https://github.com/SparkAudio/Spark-TTS) | optional | 8G | Spark-TTS, simple inference, Chinese + English | Apache-2.0 |
 | [hexgrad/kokoro](https://github.com/hexgrad/kokoro) | [![Stars](https://img.shields.io/github/stars/hexgrad/kokoro)](https://github.com/hexgrad/kokoro) | no | — | 82M small model; CPU / Apple Silicon English voiceover | Apache-2.0 |
+| [SparkAudio/Spark-TTS](https://github.com/SparkAudio/Spark-TTS) | [![Stars](https://img.shields.io/github/stars/SparkAudio/Spark-TTS)](https://github.com/SparkAudio/Spark-TTS) | optional | 8G | Spark-TTS, simple inference, Chinese + English | Apache-2.0 |
 | [fishaudio/Bert-VITS2](https://github.com/fishaudio/Bert-VITS2) | [![Stars](https://img.shields.io/github/stars/fishaudio/Bert-VITS2)](https://github.com/fishaudio/Bert-VITS2) | optional | 8G | Chinese singing / character TTS; still many voices | AGPL-3.0 |
 | [RVC-Boss/GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS) | [![Stars](https://img.shields.io/github/stars/RVC-Boss/GPT-SoVITS)](https://github.com/RVC-Boss/GPT-SoVITS) | optional | 8G | Clone from 1–2 minutes of audio; official CPU / Apple Silicon | MIT |
 
